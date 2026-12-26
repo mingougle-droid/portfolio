@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "profile": {
+    "name": "",
+    "title": "ポートフォリオ",
+    "intro": "ブラウザゲーム・Webアプリの制作物をまとめています。",
+    "updatedAt": "2026-12-26",
+    "footer": "ご覧いただき、ありがとうございます。",
+    "githubUrl": "",
+    "approach": []
+  },
+  "settings": {
+    "showExamplesWhenEmpty": true,
+    "featuredId": ""
+  },
+  "works": [
+    {
+      "id": "d-running",
+      "title": "D=Running",
+      "category": "ブラウザゲーム",
+      "summary": "横スクロールのランモードと円軌道のシューティングモードを交互にプレイし、ハイスコアを目指す制作中の2Dアクションゲーム。",
+      "description": "ランモードでは二段ジャンプと斬撃を使い、バブルを壊して基礎スコアを稼ぎます。シューティングモードでは内側と外側の円軌道を切り替え、月光を集めて倍率を上げます。最終スコアは基礎スコアと倍率を掛け合わせて算出します。ブラウザ版はPCのキーボードで遊べます。",
+      "createdAt": "2026-12",
+      "listedAt": "2026-12-25",
+      "status": "published",
+      "thumbnail": "assets/works/d-running/thumbnail.jpg",
+      "video": "",
+      "screenshots": [],
+      "demoUrl": "https://mingougle-droid.github.io/D-Running/",
+      "repositoryUrl": "https://github.com/mingougle-droid/D-Running",
+      "links": [
+        { "label": "プレイ動画（YouTube）", "url": "https://youtu.be/_vgxvdMvxN8" }
+      ],
+      "technologies": ["Unity 6", "C#", "URP"],
+      "highlights": [
+        "ランモードとシューティングモードを切り替えながら、HP・基礎スコア・倍率を引き継ぎます。",
+        "シューティングモードの移動には三角関数を使い、倍率を上げる月光は内側と外側の軌道に確率で出現します。"
+      ],
+      "learnings": "",
+      "nextSteps": ""
+    }
+  ],
+  "examples": [
+    {
+      "id": "sample-game",
+      "title": "ブラウザゲームの掲載例",
+      "category": "ブラウザゲーム",
+      "summary": "ゲームの特徴や遊び方を短く紹介するためのサンプル。",
+      "description": "これはポートフォリオの表示確認用サンプルです。実際の作品を登録すると、画像・動画・公開URLとともに作品の概要が表示されます。",
+      "createdAt": null,
+      "status": "published",
+      "thumbnail": "",
+      "video": "",
+      "screenshots": [],
+      "demoUrl": "",
+      "repositoryUrl": "",
+      "links": [],
+      "technologies": ["HTML", "CSS", "JavaScript"],
+      "highlights": ["制作物のルールや特徴をここに記録します。", "実装・設計で工夫したことを整理できます。"],
+      "learnings": "制作を通じて得た知識を記録します。",
+      "nextSteps": "今後の改善点や課題を記録します。"
+    },
+    {
+      "id": "sample-web-app",
+      "title": "Webアプリの掲載例",
+      "category": "Webアプリ",
+      "summary": "アプリの目的や主要機能を短く紹介するためのサンプル。",
+      "description": "これは表示確認用のサンプルです。公開ページへのリンクは、実際に登録する作品がある場合にのみ表示されます。",
+      "createdAt": null,
+      "status": "published",
+      "thumbnail": "",
+      "video": "",
+      "screenshots": [],
+      "demoUrl": "",
+      "repositoryUrl": "",
+      "links": [],
+      "technologies": [],
+      "highlights": [],
+      "learnings": "",
+      "nextSteps": ""
+    }
+  ]
+}
